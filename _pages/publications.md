@@ -7,8 +7,8 @@ author_profile: true
 
 ### Condition Monitoring Framework for Subsystems of a Ground-Based Telescope
 
-*Journal of Dynamics, Monitoring and Diagnostics (JDMD) · Second Author*
+*ASME · October 2026 · Second Author*
 
-Submitted on **15 November 2026**.
+Submitted to the *Journal of Nondestructive Evaluation, Diagnostics and Prognostics of Engineering Systems*.
 
-**Status:** Under consideration.
+**Status:** Submitted.
